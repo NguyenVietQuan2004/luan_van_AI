@@ -1,0 +1,28 @@
+{{ quoc_hieu | upper }}
+{{ khau_hieu }}
+
+{{ co_quan_don_vi | upper }}
+
+{{ so }}
+{{ ngay_thang_nam }}
+
+{{ ten_bien_ban }}
+V/v {{ ve_viec }}
+
+Kính gửi: {{ kinh_gui }}
+
+{% for block in noi_dung %}
+{% if block.is_heading %}
+{{ block.id }}. {{ block.title }}
+{% else %}
+{{ block.text | indent(0) }}
+{% endif %}
+
+{% endfor %}
+
+Nơi nhận:
+- Như trên;
+- Lưu: VT.
+
+NGƯỜI CHỦ TRÌ                  NGƯỜI LẬP BIÊN BẢN
+(Ký, ghi rõ họ tên)             (Ký, ghi rõ họ tên)
